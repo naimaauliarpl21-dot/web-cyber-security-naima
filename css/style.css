@@ -1,0 +1,180 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #071526;
+    color: white;
+    min-height: 100vh;
+}
+
+.container {
+    width: 90%;
+    max-width: 850px;
+    margin: auto;
+    padding: 25px 0;
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+header h2 {
+    color: #42e8e0;
+    font-size: 20px;
+}
+
+header p {
+    color: #aab8c8;
+    font-size: 13px;
+}
+
+.game-box {
+    background: #12263d;
+    padding: 40px 30px;
+    border-radius: 20px;
+    border: 1px solid #28506b;
+    min-height: 450px;
+    text-align: center;
+}
+
+.screen {
+    display: none;
+}
+
+.screen.active {
+    display: block;
+}
+
+.hero-icon {
+    font-size: 65px;
+    margin-bottom: 20px;
+}
+
+h1 {
+    color: #42e8e0;
+    margin-bottom: 20px;
+}
+
+h2 {
+    margin-bottom: 20px;
+}
+
+.screen p {
+    color: #c4d2df;
+    line-height: 1.7;
+    margin-bottom: 15px;
+}
+
+button {
+    background: linear-gradient(90deg, #a3ff68, #42e8e0);
+    color: #071526;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 10px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 20px;
+}
+
+button:hover {
+    opacity: 0.85;
+}
+
+button:disabled {
+    opacity: 0.4;
+    cursor: not-allowed;
+}
+
+.info {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 15px;
+    color: #42e8e0;
+}
+
+.progress {
+    background: #30445a;
+    height: 8px;
+    border-radius: 10px;
+    margin-bottom: 30px;
+    overflow: hidden;
+}
+
+#progress-bar {
+    background: #a3ff68;
+    width: 10%;
+    height: 100%;
+    transition: width 0.3s;
+}
+
+#question {
+    font-size: 21px;
+    line-height: 1.5;
+}
+
+#answers {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.answer-btn {
+    background: #203b56;
+    color: white;
+    border: 1px solid #42e8e0;
+    padding: 15px;
+    border-radius: 10px;
+    text-align: left;
+    margin: 0;
+}
+
+.answer-btn.correct {
+    background: #267c4b;
+}
+
+.answer-btn.wrong {
+    background: #923c45;
+}
+
+#feedback {
+    margin-top: 20px;
+    font-weight: bold;
+}
+
+#final-score {
+    font-size: 60px;
+    color: #a3ff68;
+}
+
+footer {
+    text-align: center;
+    color: #8fa4b8;
+    margin-top: 25px;
+    font-size: 12px;
+}
+
+@media (max-width: 600px) {
+    header {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .game-box {
+        padding: 30px 18px;
+    }
+
+    #answers {
+        grid-template-columns: 1fr;
+    }
+
+    #question {
+        font-size: 18px;
+    }
+}

@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cyber Security Hero</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h2>🛡️ CYBER SECURITY HERO</h2>
+            <p>Digital Safety Game</p>
+        </header>
+
+        <main class="game-box">
+
+            <!-- HALAMAN UTAMA -->
+            <section id="home" class="screen active">
+                <img src="assets/images/hero.png.jpg" alt="Cyber Security Hero">
+
+                <h1>CYBER SECURITY HERO</h1>
+                <p>
+                    Jadilah pahlawan keamanan digital!
+                    Jawab pertanyaan dan lindungi dirimu
+                    dari ancaman internet.
+                </p>
+                <button onclick="showInstructions()">MULAI GAME</button>
+            </section>
+
+            <!-- ATURAN PERMAINAN -->
+            <section id="instructions" class="screen">
+                <h2>Aturan Permainan</h2>
+                <p>1. Baca pertanyaan dengan teliti.</p>
+                <p>2. Pilih satu jawaban yang benar.</p>
+                <p>3. Jawaban benar mendapat 10 poin.</p>
+                <p>4. Selesaikan 10 pertanyaan.</p>
+
+                <button onclick="startGame()">SAYA SIAP</button>
+            </section>
+
+            <!-- MATERI PERLINDUNGAN DIGITAL -->
+            <section id="protection" class="screen">
+                <h2>Perlindungan Digital</h2>
+
+                <img src="assets/images/protection.png.jpg"
+                     alt="Perlindungan Digital">
+
+                <p>
+                    Lindungi data pribadi, gunakan kata sandi
+                    yang kuat, dan jangan membagikan informasi
+                    pribadi kepada orang lain.
+                </p>
+
+                <button onclick="showInstructions()">LANJUTKAN</button>
+            </section>
+
+            <!-- MATERI PHISHING -->
+            <section id="phishing" class="screen">
+                <h2>Apa Itu Phishing?</h2>
+
+                <img src="assets/images/phishing.png.jpg"
+                     alt="Ancaman Phishing">
+
+                <p>
+                    Phishing adalah upaya penipuan untuk
+                    mencuri informasi pribadi melalui pesan
+                    atau tautan palsu.
+                </p>
+
+                <button onclick="showInstructions()">LANJUTKAN</button>
+            </section>
+
+            <!-- HALAMAN PERTANYAAN -->
+            <section id="quiz" class="screen">
+                <div class="info">
+                    <span id="number">Soal 1/10</span>
+                    <span>Skor: <b id="score">0</b></span>
+                </div>
+
+                <div class="progress">
+                    <div id="progress-bar"></div>
+                </div>
+
+                <h2 id="question">Pertanyaan</h2>
+
+                <div id="answers"></div>
+
+                <p id="feedback"></p>
+
+                <button id="next-btn" onclick="nextQuestion()" disabled>
+                    SELANJUTNYA
+                </button>
+            </section>
+
+            <!-- HASIL PERMAINAN -->
+            <section id="result" class="screen">
+                <div class="hero-icon">🏆</div>
+                <h2>GAME SELESAI!</h2>
+                <p>Skor akhir kamu:</p>
+                <h1 id="final-score">0</h1>
+                <p id="message"></p>
+                <button onclick="restartGame()">MAIN KEMBALI</button>
+            </section>
+
+        </main>
+
+        <footer>
+            Cyber Security Hero | Think Before You Click
+        </footer>
+    </div>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
